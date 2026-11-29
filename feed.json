@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:31:30+00:00",
+ "updated": "2026-11-29T13:18:02+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,18 +173,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-   "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo… The post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "date": "2026-11-28",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
    "title": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
    "summary": "German rocket builder HyImpulse has completed the first hot-fire test of its HyPLOX-90 hybrid rocket motor equipped with a thrust vector control system, marking a milestone in the development of its SL1 orbital launch vehicle. HyImpulse announced the successful test in a 27 November update. Speaking to European…",
@@ -193,17 +181,6 @@
    "date": "2026-11-28",
    "cats": [
     "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-   "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-   "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-   "date": "2026-11-27",
-   "cats": [
     "launch"
    ]
   },
@@ -219,45 +196,12 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-   "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-   "summary": "Ten rockets are set to launch over the next week, with three visiting two different… The post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-   "date": "2026-11-25",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
    "title": "MaiaSpace Ships Maia Mechanical Models to Launch Site",
    "summary": "ArianeGroup subsidiary MaiaSpace has shipped full-scale mechanical models of the first and second stages of its Maia rocket to French Guiana. The stages will be used for a series of combined tests at the Guiana Space Centre in the first half of 2027. MaiaSpace announced on 25 November that the two stages left the…",
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/maiaspace-ships-maia-mechanical-models-to-launch-site/",
    "date": "2026-11-25",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-   "title": "BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch",
-   "summary": "At 18:24 UTC on Saturday, Nov. 21, the European Space Agency (ESA) and the Japanese… The post BepiColombo successfully enters orbit of Mercury, suffers orbit-altering software glitch appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/bepicolombo-moi/",
-   "date": "2026-11-24",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-   "title": "Tiangong Space Station welcomes first international visitor",
-   "summary": "China has launched the Shenzhou-24 crewed spacecraft to the Tiangong (“heavenly palace”) space station. The… The post Tiangong Space Station welcomes first international visitor appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/shenzhou-24/",
-   "date": "2026-11-24",
    "cats": [
     "launch"
    ]
@@ -282,29 +226,6 @@
    "date": "2026-11-24",
    "cats": [
     "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-   "title": "Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits",
-   "summary": "Northrop Grumman has contracted a sixth Falcon 9 launch for its Cygnus resupply spacecraft, extending… The post Northrop books sixth Falcon 9 for Cygnus as Antares 330 waits appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/northrop-sixth-f9-cygnus-antares-waits/",
-   "date": "2026-11-23",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/progress-ms-36/",
-   "title": "Progress MS-36 launches to ISS from Baikonur",
-   "summary": "The fourth and final Progress cargo ship resupply mission to the International Space Station of… The post Progress MS-36 launches to ISS from Baikonur appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/progress-ms-36/",
-   "date": "2026-11-23",
-   "cats": [
-    "launch"
    ]
   },
   {
