@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:23:47+00:00",
+ "updated": "2026-12-01T20:20:16+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,17 @@
    ]
   },
   {
+   "id": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "title": "Starship V3 build and test timelines point toward rapid cadence",
+   "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "date": "2026-12-01",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
    "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
    "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
@@ -329,17 +340,6 @@
    "date": "2026-11-23",
    "cats": [
     "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/progress-ms-36/",
-   "title": "Progress MS-36 launches to ISS from Baikonur",
-   "summary": "The fourth and final Progress cargo ship resupply mission to the International Space Station of… The post Progress MS-36 launches to ISS from Baikonur appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/progress-ms-36/",
-   "date": "2026-11-23",
-   "cats": [
     "launch"
    ]
   },
