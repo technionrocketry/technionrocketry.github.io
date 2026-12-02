@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:30:59+00:00",
+ "updated": "2026-12-02T20:14:33+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -170,6 +170,17 @@
    "date": null,
    "cats": [
     "academic"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
+   "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
+   "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
+   "date": "2026-12-02",
+   "cats": [
+    "launch"
    ]
   },
   {
@@ -355,14 +366,69 @@
    ]
   },
   {
-   "id": "https://europeanspaceflight.com/denmarks-gomspace-secures-e8m-contract-for-blue-origin-moon-mission/",
-   "title": "Denmark’s GomSpace Secures €8M Contract for Blue Origin Moon Mission",
-   "summary": "Danish satellite manufacturer GomSpace has secured an €8 million contract to continue developing two spacecraft for Blue Origin’s lunar resource prospecting mission. In its 19 November announcement confirming the start of phase two of the project’s development, GomSpace did not identify Blue Origin as the customer,…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/denmarks-gomspace-secures-e8m-contract-for-blue-origin-moon-mission/",
-   "date": "2026-11-21",
+   "id": "http://arxiv.org/abs/2610.20612v1",
+   "title": "AeroProp-X: An Open-Source, Self-Verifying Method-of-Characteristics Toolkit for Edge-Capable Rocket Nozzle Design and Aerothermodynamic Analysis",
+   "summary": "The design of supersonic rocket nozzles by the Method of Characteristics is a mature discipline, yet the software that implements it is frequently either proprietary, heavyweight, or opaque, which limits reproducibility and classroom and field use. This paper presents AeroProp-X, an open-source, dependency-light…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2610.20612v1",
+   "date": "2026-06-24",
    "cats": [
-    "orbital"
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2512.23443v1",
+   "title": "Adaptive Fusion Graph Network for 3D Strain Field Prediction in Solid Rocket Motor Grains",
+   "summary": "Local high strain in solid rocket motor grains is a primary cause of structural failure. However, traditional numerical simulations are computationally expensive, and existing surrogate models cannot explicitly establish geometric models and accurately capture high-strain regions. Therefore, this paper proposes an…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2512.23443v1",
+   "date": "2025-12-29",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2512.12317v1",
+   "title": "Experimental and Numerical Analysis of the Intermittentency in a Nozzle Overexpanded-Flow",
+   "summary": "The present work reports an investigation into the statistical properties of wall-pressure fluctuations in a highly over-expanded nozzle flow, characterized by significant shock-induced flow separation. This regime is extremely hazardous to rocket nozzles, as it leads to very high off-axis loads. The database under…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2512.12317v1",
+   "date": "2025-12-13",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2411.19792v2",
+   "title": "Coupled Flow-Thermal Analysis of a Rocket Nozzle with Charring Ablative Thermal Protection System",
+   "summary": "This paper presents a conjugate flow-thermal analysis of a rocket nozzle protected by a charring ablative thermal protection system (TPS). The study employs a coupled approach, integrating a CFD solver with an in-house transient material response code through the exchange of boundary conditions at the fluid-solid…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2411.19792v2",
+   "date": "2024-11-29",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2411.08731v1",
+   "title": "Combustion Instabilities in Complex Chamber Geometries of Solid Propellant Rocket Motors",
+   "summary": "High-frequency combustion instabilities can lead to significant fluctuations in chamber pressure, affecting the structural integrity and performance of solid rocket motors. Since these instabilities manifest as acoustic oscillations during combustion, a mathematical model has been developed to calculate the chamber…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2411.08731v1",
+   "date": "2024-10-24",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2403.08901v3",
+   "title": "A Framework for Strategic Discovery of Credible Neural Network Surrogate Models under Uncertainty",
+   "summary": "The widespread integration of deep neural networks in developing data-driven surrogate models for high-fidelity simulations of complex physical systems highlights the critical necessity for robust uncertainty quantification techniques and credibility assessment methodologies, ensuring the reliable deployment of…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2403.08901v3",
+   "date": "2024-03-13",
+   "cats": [
+    "academic"
    ]
   }
  ]
