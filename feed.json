@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:36:13+00:00",
+ "updated": "2026-12-08T19:19:54+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -250,17 +250,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
-   "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "date": "2026-11-27",
-   "cats": [
-    "orbital"
    ]
   },
   {
