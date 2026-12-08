@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:36:04+00:00",
+ "updated": "2026-12-08T07:38:54+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,28 @@
    ]
   },
   {
+   "id": "http://arxiv.org/abs/2612.10743v1",
+   "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
+   "summary": "Traditional numerical guidance methods for powered landing of reusable launch vehicles are typically limited by high computational complexity and inadequate real-time performance. Moreover, insufficient consideration of attitude smoothness may lead to severe fluctuations in guidance commands, while most existing…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.10743v1",
+   "date": "2026-12-07",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+   "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+   "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
+   "date": "2026-12-06",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
    "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
    "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
@@ -182,6 +204,17 @@
    "cats": [
     "orbital",
     "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+   "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+   "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+   "date": "2026-12-04",
+   "cats": [
+    "orbital"
    ]
   },
   {
@@ -196,11 +229,34 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+   "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+   "summary": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability could cost €9…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
+   "date": "2026-12-03",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
    "title": "Latitude advances Zephyr second stage from factory to test stand",
    "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
    "source": "NASASpaceflight",
    "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
+   "date": "2026-12-02",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
+   "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
+   "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
    "date": "2026-12-02",
    "cats": [
     "launch"
@@ -242,6 +298,18 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+   "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
+   "summary": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
+   "date": "2026-11-30",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
    "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
@@ -254,14 +322,26 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
-   "title": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-   "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival… The post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/",
+   "id": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
+   "title": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
+   "summary": "German rocket builder HyImpulse has completed the first hot-fire test of its HyPLOX-90 hybrid rocket motor equipped with a thrust vector control system, marking a milestone in the development of its SL1 orbital launch vehicle. HyImpulse announced the successful test in a 27 November update. Speaking to European…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/",
+   "date": "2026-11-28",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
+   "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
+   "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
    "date": "2026-11-27",
    "cats": [
-    "launch"
+    "orbital"
    ]
   },
   {
@@ -293,6 +373,17 @@
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2611.08121v1",
    "date": "2026-11-05",
+   "cats": [
+    "academic"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2612.08057v1",
+   "title": "Effects of Solid-Solid Collisions on Alumina Particle Dispersion in High-Altitude Solid Rocket Motor Exhaust Plumes",
+   "summary": "High-altitude solid rocket motor exhaust plumes are multiscale flows comprising combustion gas and alumina particles spanning a wide range of sizes. Accurate prediction of these plumes requires accounting for gas-gas, gas-solid, and solid-solid interactions. Although solid-solid collisions have often been neglected…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.08057v1",
+   "date": "2026-10-30",
    "cats": [
     "academic"
    ]
@@ -340,17 +431,6 @@
    "cats": [
     "academic",
     "launch"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2609.28759v1",
-   "title": "Fuel-optimal Boost-Back Guidance via Successive Convexification with a Terminal Constraint for ReusableLaunch Vehicles",
-   "summary": "This paper proposes a fuel-optimal boost-back guidance algorithm for reusable launch vehicles using successive convexification (SCvx). The guidance problem is formulated as a free-final-time optimal control problem with a terminal instantaneous impact point (IIP) constraint. This constraint depends only on the…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2609.28759v1",
-   "date": "2026-09-23",
-   "cats": [
-    "academic"
    ]
   },
   {
@@ -448,17 +528,6 @@
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2411.08731v1",
    "date": "2024-10-24",
-   "cats": [
-    "academic"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2403.08901v3",
-   "title": "A Framework for Strategic Discovery of Credible Neural Network Surrogate Models under Uncertainty",
-   "summary": "The widespread integration of deep neural networks in developing data-driven surrogate models for high-fidelity simulations of complex physical systems highlights the critical necessity for robust uncertainty quantification techniques and credibility assessment methodologies, ensuring the reliable deployment of…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2403.08901v3",
-   "date": "2024-03-13",
    "cats": [
     "academic"
    ]
