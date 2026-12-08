@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:38:54+00:00",
+ "updated": "2026-12-08T13:36:13+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -195,18 +195,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-   "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "date": "2026-12-05",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
    "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
    "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement…",
@@ -215,17 +203,6 @@
    "date": "2026-12-04",
    "cats": [
     "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-   "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "date": "2026-12-03",
-   "cats": [
-    "launch"
    ]
   },
   {
@@ -241,17 +218,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "title": "Latitude advances Zephyr second stage from factory to test stand",
-   "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "date": "2026-12-02",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
    "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
    "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]…",
@@ -263,59 +229,12 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "title": "Starship V3 build and test timelines point toward rapid cadence",
-   "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "date": "2026-12-01",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
-   "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "date": "2026-11-30",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-   "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50… The post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "date": "2026-11-30",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
    "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
    "summary": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the…",
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
    "date": "2026-11-30",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-   "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply… The post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "date": "2026-11-28",
    "cats": [
     "orbital",
     "launch"
