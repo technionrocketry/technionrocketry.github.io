@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:59:34+00:00",
+ "updated": "2026-12-10T08:19:31+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -184,6 +184,17 @@
    ]
   },
   {
+   "id": "http://arxiv.org/abs/2612.14938v1",
+   "title": "Streamwise twin liquid jets in supersonic crossflow: Jet spacing, interaction regimes, and droplet formation",
+   "summary": "This work examines how the breakup mechanisms and final droplet sizes of twin liquid jets in a supersonic crossflow ($M_\\infty=2.5$) differ from those of an equivalent single jet ($SJ$) as the streamwise jet spacing ($s_x/D$) changes. Near the injector, before the jets interact, the windward surface of the upstream…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.14938v1",
+   "date": "2026-12-09",
+   "cats": [
+    "missiles"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
    "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
    "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
@@ -302,18 +313,6 @@
    "summary": "As 2026 draws toward its final month, this week features a relatively light menu of… The post Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week appeared first on NASASpaceFlight.com .",
    "source": "NASASpaceflight",
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
-   "date": "2026-11-30",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-   "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-   "summary": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
    "date": "2026-11-30",
    "cats": [
     "orbital",
@@ -449,17 +448,6 @@
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2604.06397v1",
    "date": "2026-04-07",
-   "cats": [
-    "missiles"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2601.18404v1",
-   "title": "Flash evaporation Riemann Problem: Formulation and its Exact Solution",
-   "summary": "Flash evaporation, a liquid-to-gas phase transition phenomenon in real fluids, is prevalent in aerospace propulsion systems. To elucidate the physical mechanisms of such complex flows and provide theoretical benchmarks for Computational Fluid Dynamics simulations, this paper formalizes the Flash evaporation Riemann…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2601.18404v1",
-   "date": "2026-01-26",
    "cats": [
     "missiles"
    ]
