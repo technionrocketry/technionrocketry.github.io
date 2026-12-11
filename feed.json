@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:59:21+00:00",
+ "updated": "2026-12-11T08:07:13+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,17 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "title": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+   "summary": "Italian aerospace and defence giant Leonardo has announced plans to increase its stake in Avio from 18.04% to as much as 29.9%. Despite the move, the company has expressed support for Finnish satellite operator ICEYE’s interest in acquiring Avio and ruled out launching a competing bid. In a 10 December announcement,…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
+   "date": "2026-12-11",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
    "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
    "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA…",
@@ -206,18 +217,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "date": "2026-12-08",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "http://arxiv.org/abs/2612.10743v1",
    "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
    "summary": "Traditional numerical guidance methods for powered landing of reusable launch vehicles are typically limited by high computational complexity and inadequate real-time performance. Moreover, insufficient consideration of attitude smoothness may lead to severe fluctuations in guidance commands, while most existing…",
@@ -240,18 +239,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-   "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "date": "2026-12-05",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
    "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
    "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement…",
@@ -260,17 +247,6 @@
    "date": "2026-12-04",
    "cats": [
     "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-   "summary": "NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on… The post Europa Clipper completes flyby of Earth on way to Jupiter system appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/",
-   "date": "2026-12-03",
-   "cats": [
-    "launch"
    ]
   },
   {
@@ -283,39 +259,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "title": "Latitude advances Zephyr second stage from factory to test stand",
-   "summary": "French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the… The post Latitude advances Zephyr second stage from factory to test stand appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/",
-   "date": "2026-12-02",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-   "title": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-   "summary": "Portugal is moving ahead with plans to build a €15 million launch facility for the Portuguese Air Force on the island of Santa Maria in the Azores. The plans have drawn opposition from the company developing a commercial spaceport on the island, which has warned that it could be forced to abandon the project if […]…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/",
-   "date": "2026-12-02",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "title": "Starship V3 build and test timelines point toward rapid cadence",
-   "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is… The post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-   "date": "2026-12-01",
-   "cats": [
-    "orbital"
    ]
   },
   {
