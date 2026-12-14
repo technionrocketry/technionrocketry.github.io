@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:59:37+00:00",
+ "updated": "2026-12-14T08:45:28+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,18 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+   "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+   "summary": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spitzl explained that…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+   "date": "2026-12-14",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
@@ -283,17 +295,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-   "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-   "summary": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framework agreement…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-   "date": "2026-12-04",
-   "cats": [
-    "orbital"
    ]
   },
   {
