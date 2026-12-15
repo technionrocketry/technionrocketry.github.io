@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:41:23+00:00",
+ "updated": "2026-12-15T01:57:51+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -170,6 +170,17 @@
    "date": null,
    "cats": [
     "academic"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "date": "2026-12-14",
+   "cats": [
+    "launch"
    ]
   },
   {
