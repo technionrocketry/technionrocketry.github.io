@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:57:51+00:00",
+ "updated": "2026-12-15T08:15:17+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -294,17 +294,6 @@
    "date": "2026-12-07",
    "cats": [
     "academic"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
-   "title": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
-   "summary": "As the German aerospace agency DLR conducts a final round of testing of its Reusability Flight Experiment (ReFEx), it has announced that it is targeting May 2027 for the demonstrator’s launch. The flight had previously been expected to take place before the end of 2026. In a 3 December update, DLR revealed that ReFEx…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/",
-   "date": "2026-12-06",
-   "cats": [
-    "launch"
    ]
   },
   {
