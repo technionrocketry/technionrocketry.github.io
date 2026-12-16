@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:27:20+00:00",
+ "updated": "2026-12-16T07:15:34+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -170,6 +170,17 @@
    "date": null,
    "cats": [
     "academic"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+   "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "date": "2026-12-16",
+   "cats": [
+    "launch"
    ]
   },
   {
@@ -353,11 +364,11 @@
    ]
   },
   {
-   "id": "http://arxiv.org/abs/2612.08057v1",
+   "id": "http://arxiv.org/abs/2612.08057v2",
    "title": "Effects of Solid-Solid Collisions on Alumina Particle Dispersion in High-Altitude Solid Rocket Motor Exhaust Plumes",
    "summary": "High-altitude solid rocket motor exhaust plumes are multiscale flows comprising combustion gas and alumina particles spanning a wide range of sizes. Accurate prediction of these plumes requires accounting for gas-gas, gas-solid, and solid-solid interactions. Although solid-solid collisions have often been neglected…",
    "source": "arXiv",
-   "url": "http://arxiv.org/abs/2612.08057v1",
+   "url": "http://arxiv.org/abs/2612.08057v2",
    "date": "2026-10-30",
    "cats": [
     "academic"
