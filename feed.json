@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:12:44+00:00",
+ "updated": "2026-12-17T18:59:14+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -195,17 +195,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-   "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-   "date": "2026-12-14",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
    "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
    "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after…",
@@ -226,29 +215,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-   "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-   "date": "2026-12-13",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-   "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
-   "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
-   "date": "2026-12-11",
-   "cats": [
-    "orbital"
    ]
   },
   {
@@ -285,18 +251,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "title": "Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled",
-   "summary": "Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio… The post Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-120826/",
-   "date": "2026-12-08",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "http://arxiv.org/abs/2612.10743v1",
    "title": "Semi-analytical powered-landing guidance with two-level thrust switching and attitude smoothness",
    "summary": "Traditional numerical guidance methods for powered landing of reusable launch vehicles are typically limited by high computational complexity and inadequate real-time performance. Moreover, insufficient consideration of attitude smoothness may lead to severe fluctuations in guidance commands, while most existing…",
@@ -305,18 +259,6 @@
    "date": "2026-12-07",
    "cats": [
     "academic"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "title": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-   "summary": "Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at… The post Blue Origin fires up first New Glenn GS2 on historic B-2 stand appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/",
-   "date": "2026-12-05",
-   "cats": [
-    "orbital",
-    "launch"
    ]
   },
   {
