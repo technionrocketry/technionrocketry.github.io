@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:16:13+00:00",
+ "updated": "2026-12-17T07:16:22+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,17 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "date": "2026-12-17",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
    "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
    "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD…",
@@ -258,17 +269,6 @@
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
    "date": "2026-12-10",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
-   "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-   "summary": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to the Italian…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
-   "date": "2026-12-09",
    "cats": [
     "orbital"
    ]
