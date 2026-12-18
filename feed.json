@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:15:48+00:00",
+ "updated": "2026-12-18T07:21:08+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -281,17 +281,6 @@
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/",
    "date": "2026-12-11",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-   "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-   "summary": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August announcement, ESA…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
-   "date": "2026-12-10",
    "cats": [
     "orbital"
    ]
