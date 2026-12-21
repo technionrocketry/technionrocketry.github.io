@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:40:16+00:00",
+ "updated": "2026-12-21T13:19:54+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -184,6 +184,42 @@
    ]
   },
   {
+   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "title": "Starship Flight 16 moving into attempt 2 following Ground Side Issue",
+   "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch… The post Starship Flight 16 moving into attempt 2 following Ground Side Issue appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "date": "2026-12-20",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "date": "2026-12-19",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+   "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "date": "2026-12-17",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
    "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
    "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux,…",
@@ -217,6 +253,17 @@
    ]
   },
   {
+   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "date": "2026-12-14",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/italy-and-nasa-formalise-agreement-to-build-and-launch-lunar-habitat/",
    "title": "Italy and NASA Formalise Agreement to Build and Launch Lunar Habitat",
    "summary": "The Italian Space Agency (ASI) and NASA have formalised an agreement that will see Italy develop a lunar habitat for the US space agency’s planned base on the surface of the Moon. Signed on 8 December at the Italian Embassy in Washington, the agreement formalises a Statement of Intent signed in March, just days after…",
@@ -237,6 +284,29 @@
    "cats": [
     "orbital",
     "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+   "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with… The post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+   "date": "2026-12-13",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+   "title": "BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities",
+   "summary": "Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission… The post BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/",
+   "date": "2026-12-11",
+   "cats": [
+    "orbital"
    ]
   },
   {
