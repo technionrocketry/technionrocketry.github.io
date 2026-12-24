@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:01:01+00:00",
+ "updated": "2026-12-24T06:11:58+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -181,6 +181,17 @@
    "date": "2026-12-23",
    "cats": [
     "launch"
+   ]
+  },
+  {
+   "id": "http://arxiv.org/abs/2612.38392v1",
+   "title": "Residual-Guided In Situ Neural Surrogates for Accelerating Multiphysics CFD",
+   "summary": "Repeated evaluation of expensive physics models can bottleneck unsteady computational fluid dynamics simulations. This work presents a fully in-situ neural-network framework that collects training data from a detailed model, trains and deploys a compact surrogate within the CFD solver, and uses physical-residual…",
+   "source": "arXiv",
+   "url": "http://arxiv.org/abs/2612.38392v1",
+   "date": "2026-12-23",
+   "cats": [
+    "missiles"
    ]
   },
   {
@@ -448,17 +459,6 @@
    "source": "arXiv",
    "url": "http://arxiv.org/abs/2607.01234v1",
    "date": "2026-06-17",
-   "cats": [
-    "missiles"
-   ]
-  },
-  {
-   "id": "http://arxiv.org/abs/2604.06397v1",
-   "title": "Transonic flow past the complex cavity-sub-cavity configurations",
-   "summary": "The study investigates the physics of unsteady flow in complex cavity geometries operating in the transonic regime. A two-dimensional Detached Eddy Simulation (DES) approach is used for the preliminary analysis. The cavity configuration examined in this work arises from the integration of a scramjet engine with a…",
-   "source": "arXiv",
-   "url": "http://arxiv.org/abs/2604.06397v1",
-   "date": "2026-04-07",
    "cats": [
     "missiles"
    ]
