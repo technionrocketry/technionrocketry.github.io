@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T21:54:32+00:00",
+ "updated": "2026-12-27T05:50:57+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,17 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
+   "title": "PLD Space Completes Key MIURA 5 Engine and Integrated Stage Tests",
+   "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is still working toward an inaugural flight in the first half of 2027. In a 22 December statement to European Spaceflight,…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/pld-space-completes-key-miura-5-engine-and-integrated-stage-tests/",
+   "date": "2026-12-23",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
    "id": "http://arxiv.org/abs/2612.38392v1",
    "title": "Residual-Guided In Situ Neural Surrogates for Accelerating Multiphysics CFD",
    "summary": "Repeated evaluation of expensive physics models can bottleneck unsteady computational fluid dynamics simulations. This work presents a fully in-situ neural-network framework that collects training data from a detailed model, trains and deploys a compact surrogate within the CFD solver, and uses physical-residual…",
@@ -181,6 +192,119 @@
    "date": "2026-12-23",
    "cats": [
     "missiles"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+   "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+   "date": "2026-12-22",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+   "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+   "date": "2026-12-22",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+   "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+   "summary": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously subscribed funding…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+   "date": "2026-12-21",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "title": "Starship Flight 16 conducts first double catch mission",
+   "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+   "date": "2026-12-20",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+   "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+   "date": "2026-12-19",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "title": "Weather further delays Ariane 6 launch with MetOp-SGB1",
+   "summary": "Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least… The post Weather further delays Ariane 6 launch with MetOp-SGB1 appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+   "date": "2026-12-17",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+   "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
+   "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux,…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
+   "date": "2026-12-17",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
+   "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
+   "date": "2026-12-17",
+   "cats": [
+    "orbital"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "title": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+   "summary": "In early December, the regional government of Castilla-La Mancha announced its backing for a proposed €220 million testing and launch facility in inland Spain. However, with the European Space Agency denying direct involvement despite the regional government having claimed its support, Spanish rocket builder PLD…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/",
+   "date": "2026-12-16",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
+   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+   "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,… The post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+   "date": "2026-12-14",
+   "cats": [
+    "launch"
    ]
   },
   {
