@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:44:12+00:00",
+ "updated": "2026-12-28T22:32:22+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,13 +173,37 @@
    ]
   },
   {
+   "id": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "title": "Avio’s Vega C launches all-Italian radar constellation",
+   "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
+   "date": "2026-12-28",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
    "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-   "summary": "NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
+   "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
    "source": "NASASpaceflight",
    "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
    "date": "2026-12-28",
    "cats": [
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "title": "Avio Completes Third and Final Vega C Mission of 2026",
+   "summary": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an Ariane 6 mission.…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
+   "date": "2026-12-28",
+   "cats": [
+    "orbital",
     "launch"
    ]
   },
@@ -292,17 +316,6 @@
    "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux,…",
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-   "date": "2026-12-17",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
-   "title": "Italian Regulator Suspends Review of ICEYE’s €2 Billion Avio Takeover Bid",
-   "summary": "The Italian financial markets regulator CONSOB has temporarily suspended its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio and has requested additional information before resuming. In a 16 December announcement, ICEYE explained that CONSOB had suspended its…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/italian-regulator-suspends-review-of-iceyes-e2-billion-avio-takeover-bid/",
    "date": "2026-12-17",
    "cats": [
     "orbital"
