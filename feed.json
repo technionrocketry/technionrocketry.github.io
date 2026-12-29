@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:13:51+00:00",
+ "updated": "2026-12-29T20:00:37+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,29 @@
    ]
   },
   {
+   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
+   "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
+   "source": "NASASpaceflight",
+   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
+   "date": "2026-12-29",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
+   "summary": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for the final phase of the spaceport’s construction. Spaceport 1 is Scotland’s third commercial vertical launch site project, following…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
+   "date": "2026-12-29",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
    "id": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
    "title": "Avio’s Vega C launches all-Italian radar constellation",
    "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
@@ -308,17 +331,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-   "title": "ArianeGroup Abruptly Replaces MaiaSpace CEO with Head of Arianespace",
-   "summary": "ArianeGroup has abruptly replaced long-serving MaiaSpace CEO Yohann Leroy with Arianespace CEO David Cavaillolès. Leroy had led the French rocket builder since its founding in 2022. In a 15 December announcement, ArianeGroup confirmed that the appointment would take effect immediately and that Caroline Arnoux,…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/arianegroup-abruptly-replaces-maiaspace-ceo-with-head-of-arianespace/",
-   "date": "2026-12-17",
-   "cats": [
-    "orbital"
    ]
   },
   {
