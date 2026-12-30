@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:36:31+00:00",
+ "updated": "2026-12-30T19:36:52+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -170,6 +170,17 @@
    "date": null,
    "cats": [
     "academic"
+   ]
+  },
+  {
+   "id": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+   "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
+   "date": "2026-12-30",
+   "cats": [
+    "orbital"
    ]
   },
   {
