@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:36:52+00:00",
+ "updated": "2026-12-31T06:30:22+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,18 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "title": "Czech Satellite Turns to Vega C After Planned Falcon 9 Flight Falls Through",
+   "summary": "A Czech satellite originally expected to be launched aboard a Falcon 9 rocket will instead fly aboard Vega C, with the project’s coordinator citing a significant reduction in available SpaceX rideshare slots. In a 28 December Czech-language article for the Czech Astronomical Society, Brno Observatory and Planetarium…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/czech-satellite-turns-to-vega-c-after-planned-falcon-9-flight-falls-through/",
+   "date": "2026-12-31",
+   "cats": [
+    "orbital",
+    "launch"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/",
    "title": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
    "summary": "The UK government has offered no specific assurances that the country’s access to SpaceX’s Starshield satellite communications service will not be restricted. Responding to a 21 December parliamentary question regarding contractual safeguards protecting the country’s access to Starshield, Defence Minister Louise…",
@@ -184,58 +196,12 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-   "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-   "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed… The post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-   "date": "2026-12-29",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-   "title": "Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027",
-   "summary": "The final days of 2026 will see a quiet launch manifest, with only three launches… The post Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027 appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122926/",
-   "date": "2026-12-29",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
    "title": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
    "summary": "The local council responsible for Scotland’s Western Isles has selected a preferred bidder to operate its Spaceport 1 suborbital launch facility. It has also launched a call for the final phase of the spaceport’s construction. Spaceport 1 is Scotland’s third commercial vertical launch site project, following…",
    "source": "European Spaceflight",
    "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/",
    "date": "2026-12-29",
-   "cats": [
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-   "title": "Avio’s Vega C launches all-Italian radar constellation",
-   "summary": "Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega… The post Avio’s Vega C launches all-Italian radar constellation appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/",
-   "date": "2026-12-28",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-   "title": "SLS Short Stack primed for 39B testing ahead of Artemis III",
-   "summary": "NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad… The post SLS Short Stack primed for 39B testing ahead of Artemis III appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/",
-   "date": "2026-12-28",
    "cats": [
     "launch"
    ]
@@ -287,18 +253,6 @@
    ]
   },
   {
-   "id": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-   "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in… The post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-   "date": "2026-12-22",
-   "cats": [
-    "orbital",
-    "launch"
-   ]
-  },
-  {
    "id": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
    "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
    "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for…",
@@ -317,29 +271,6 @@
    "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
    "date": "2026-12-21",
    "cats": [
-    "launch"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "title": "Starship Flight 16 conducts first double catch mission",
-   "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23… The post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-   "date": "2026-12-20",
-   "cats": [
-    "orbital"
-   ]
-  },
-  {
-   "id": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship… The post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com .",
-   "source": "NASASpaceflight",
-   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "date": "2026-12-19",
-   "cats": [
-    "orbital",
     "launch"
    ]
   },
