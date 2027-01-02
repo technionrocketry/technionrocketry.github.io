@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:55:08+00:00",
+ "updated": "2027-01-02T06:29:14+00:00",
  "items": [
   {
    "id": "starship-flight-15",
@@ -173,6 +173,17 @@
    ]
   },
   {
+   "id": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "title": "SpaceForest Proposes Funding the Construction of a Polish Suborbital Launch Facility",
+   "summary": "Polish rocket builder SpaceForest has proposed financing the construction of a permanent suborbital launch facility on the country’s Baltic coast. In an 11 December update, the company outlined plans to establish the Polish Suborbital Flight Centre on land adjacent to the Central Air Force Training Ground in Ustka.…",
+   "source": "European Spaceflight",
+   "url": "https://europeanspaceflight.com/spaceforest-proposes-funding-the-construction-of-a-polish-suborbital-launch-facility/",
+   "date": "2027-01-02",
+   "cats": [
+    "launch"
+   ]
+  },
+  {
    "id": "https://europeanspaceflight.com/italian-regulator-resumes-review-of-iceyes-e2-billion-avio-takeover-bid/",
    "title": "Italian Regulator Resumes Review of ICEYE’s €2 Billion Avio Takeover Bid",
    "summary": "The Italian financial markets regulator CONSOB has resumed its review of Finnish satellite operator ICEYE’s €2.05 billion bid to acquire Italian rocket builder Avio following a 15-day suspension. In a 30 December announcement, ICEYE confirmed that “CONSOB has ordered the resumption of the above review period with…",
@@ -319,17 +330,6 @@
    "cats": [
     "orbital",
     "launch"
-   ]
-  },
-  {
-   "id": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
-   "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-   "summary": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer, Minister for…",
-   "source": "European Spaceflight",
-   "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
-   "date": "2026-12-22",
-   "cats": [
-    "orbital"
    ]
   },
   {
